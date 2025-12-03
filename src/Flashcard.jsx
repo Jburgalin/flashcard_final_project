@@ -1,20 +1,22 @@
 // flashcard component
-import React, { useState } from "react";
-import FlipButton from "./FlipButton";
+import React, { useState, useEffect } from "react";
 import "./Flashcard.css";
 
-function Flashcard({ question, answer }) {
+export default function Flashcard({ question, answer, resetTrigger }) {
   const [showAnswer, setShowAnswer] = useState(false);
 
+  useEffect(() => {
+    setShowAnswer(false);
+  }, [resetTrigger]);
 
   return (
     <div className="flashcard">
-      <p className="flashcard-text">
-        {showAnswer ? answer : question}
-      </p>
-      <FlipButton onClick={() => setShowAnswer(!showAnswer)} />
+      <div className="flashcard-text">
+        <h2 dangerouslySetInnerHTML={{ __html: showAnswer ? answer : question }} />
     </div>
-  );
-}
-
-export default Flashcard;
+      <button className="flip-button" onClick={() => setShowAnswer((prev) => !prev)} >
+        Flip Card
+      </button>  
+    </div>
+   );
+ }

@@ -1,10 +1,11 @@
+import React from "react";
 import "./LoadingIndicator.css";
 
-function LoadingIndicator() {
+export default function LoadingIndicator() {
   return (
     <div className="loading-indicator">
       <div className="spinner"></div>
-      <p>Loading...</p>
+      <p>Loading FlashCard...</p>
     </div>
   );
 }

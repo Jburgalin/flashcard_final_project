@@ -1,20 +1,29 @@
 .flashcard {
-    width: 300px;
-    padding: 20px;
-    margin: 15px;
-    height: 200px;
+    background-color: gray;
     border-radius: 10px;
-    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     text-align: center;
-    transition: transform 0.3s;
 }
 
-.flashcard:hover {
-    transform: scale(1.05);
-}
-
-.flashcard-text {
-    font-size: 18px;
+.card-text h2 {
+    font-size: 1.5rem;
     color: #333;
-    line-height: 1.5;
+}
+
+.flip-button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.flip-button:hover {
+    background-color: #0056b3;
 }
